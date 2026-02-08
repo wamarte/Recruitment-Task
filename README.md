@@ -4,7 +4,7 @@ Recruitment Task for Cloudfide
 
 # How to run it?
 ### 1.
-```Install python 3.12<```
+```Install python 3.14.x```
 ### 2.
 ```python -m venv venv```
 ### 3.
